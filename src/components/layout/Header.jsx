@@ -3,10 +3,13 @@ import HeroActionCard from '../cards/HeroActionCard';
 
 export default function Header({ scaleAd, pauseAd, improveAd }) {
   return (
-    <header className="rounded-[2rem] border border-slate-200 bg-white px-6 py-6 shadow-soft">
+    <header
+      id="dashboard"
+      className="rounded-[2rem] border border-slate-200 bg-white px-6 py-6 shadow-soft ring-1 ring-white/60"
+    >
       <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
         <div>
-          <Pill tone="blue">Ad Decision Dashboard</Pill>
+          <Pill tone="blue">Adpilot</Pill>
           <h1 className="mt-4 text-4xl font-semibold tracking-tight text-slate-900 md:text-5xl">
             Know Exactly What To Do With Your Ads
           </h1>

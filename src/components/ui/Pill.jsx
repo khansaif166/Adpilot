@@ -8,7 +8,7 @@ export default function Pill({ children, tone = 'slate' }) {
   };
 
   return (
-    <span className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold ${tones[tone]}`}>
+    <span className={`inline-flex items-center whitespace-nowrap rounded-full px-3 py-1 text-xs font-semibold ${tones[tone]}`}>
       {children}
     </span>
   );

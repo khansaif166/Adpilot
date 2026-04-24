@@ -3,6 +3,7 @@ import React, { useMemo, useState } from 'react';
 import { ads, insights, roadmap } from './data/ads';
 import { statusMeta } from './constants/dashboard';
 import { formatINR, getStatus } from './utils/format';
+import Navbar from './components/layout/Navbar';
 import Header from './components/layout/Header';
 import PerformanceTable from './components/layout/PerformanceTable';
 import InsightsPanel from './components/layout/InsightsPanel';
@@ -32,6 +33,8 @@ function App() {
 
   return (
     <main className="min-h-screen bg-slate-50">
+      <Navbar />
+
       <div className="mx-auto max-w-7xl px-6 py-8 lg:px-8">
         <Header scaleAd={scaleAds[0]} pauseAd={pauseAds[0]} improveAd={improveAds[0]} />
 

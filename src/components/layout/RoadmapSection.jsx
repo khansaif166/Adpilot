@@ -3,7 +3,7 @@ import RoadmapCard from '../cards/RoadmapCard';
 
 export default function RoadmapSection({ roadmap }) {
   return (
-    <section className="rounded-[2rem] bg-white p-6 shadow-soft ring-1 ring-slate-200">
+    <section id="roadmap" className="scroll-mt-24 rounded-[2rem] bg-white p-6 shadow-soft ring-1 ring-slate-200">
       <div>
         <Pill tone="amber">Coming Soon</Pill>
         <h2 className="mt-3 text-2xl font-semibold tracking-tight text-slate-900">Built based on real user feedback</h2>
